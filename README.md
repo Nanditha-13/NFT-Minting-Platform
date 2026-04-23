@@ -69,14 +69,50 @@ This project ensures **low-cost, fast, and secure NFT creation**, leveraging Ste
 ## 📂 Project Structure
 
 ```
-contracts/
- ├── nft_minting/
- ├── storage/
- ├── utils/
+## Folder Structure
 
-Cargo.toml
-README.md
-```
+```text
+NFT-minting-platform/
+├── contracts/
+│   └── hello-world/
+│       ├── src/
+│       │   ├── lib.rs
+│       │   └── test.rs
+│       ├── Cargo.toml
+│       └── Makefile
+├── frontend/
+│   ├── public/
+│   │   ├── favicon.svg
+│   │   └── icons.svg
+│   ├── src/
+│   │   ├── assets/
+│   │   │   ├── hero.png
+│   │   │   ├── react.svg
+│   │   │   └── vite.svg
+│   │   ├── components/
+│   │   │   ├── Navbar.tsx
+│   │   │   ├── NFTCard.tsx
+│   │   │   └── WalletButton.tsx
+│   │   ├── lib/
+│   │   │   ├── freighter.ts
+│   │   │   └── stellar.ts
+│   │   ├── pages/
+│   │   │   ├── Dashboard.tsx
+│   │   │   ├── GalleryPage.tsx
+│   │   │   ├── MintPage.tsx
+│   │   │   └── TransferPage.tsx
+│   │   ├── App.tsx
+│   │   ├── constants.ts
+│   │   ├── index.css
+│   │   └── main.tsx
+│   ├── index.html
+│   ├── package.json
+│   └── vite.config.ts
+├── target/
+├── Cargo.toml
+├── Cargo.lock
+└── README.md
+
 
 ---
 
